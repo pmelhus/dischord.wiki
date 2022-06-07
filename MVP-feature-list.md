@@ -55,3 +55,4 @@ Logged in users can...
 # 8. Bonus Features
 * All messaging implemented with web sockets for instant messaging.
 * Voice chat in servers for musicians to play music together.
+* Songs page for users to upload their music to showcase.
