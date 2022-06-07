@@ -9,33 +9,38 @@ Dischord, a messaging app, is a website for musicians to network and connect wit
 # 2. Hosting on Heroku
 
 # 3. Servers
-* Logged in users can create servers.
-* Logged in users can edit the name and image of their servers.
-* Logged in users can delete their servers.
-* Logged in users can view their own servers and servers they are participating in.
+Logged in users can...
+* Create servers.
+* Edit the name and image of their servers.
+* Delete their servers.
+* View their own servers and servers they are participating in.
 
 # 4. Channels
-* Logged in users can create channels on their own servers.
-* Logged in users can edit the name of their channels.
-* Logged in users can delete their channels.
-* Logged in users can view their channels on servers.
+Logged in users can...
+* Create channels on their own servers.
+* Edit the name of their channels.
+* Delete their channels.
+* View their channels on servers.
 
 # 5. Channel Messages
-* Logged in users can create channel messages in channels.
-* Logged in users can edit the message content of their messages in channels.
-* Logged in users can delete their messages.
-* Logged in users can view all of the messages in a channel.
+Logged in users can...
+* Create channel messages in channels.
+* Edit the message content of their messages in channels.
+* Delete their messages.
+* View all of the messages in a channel.
 
 # 6. Inboxes
-* Logged in users can create inboxes between themself and other users.
-* Logged in users can delete inboxes between themself and other users.
-* Logged in users can view their own inboxes.
+Logged in users can...
+* Create inboxes between themself and other users.
+* Delete inboxes between themself and other users.
+* View their own inboxes.
 
 # 7. Direct Messages
-* Logged in users can create messages inside of inboxes.
-* Logged in users can edit their messages inside of inboxes.
-* Logged in users can view their messages inside of inboxes.
-* Logged in users can delete their messages inside of inboxes.
+Logged in users can...
+* Create messages inside of inboxes.
+* Edit their messages inside of inboxes.
+* View their messages inside of inboxes.
+* Delete their messages inside of inboxes.
 
 # 7. Production README
 * Brief explanation of what the app is and does.
