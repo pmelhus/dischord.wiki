@@ -1,4 +1,4 @@
 
 
-![Dischord db schema](https://user-images.githubusercontent.com/97479364/172429913-352a6feb-d3a2-4819-91e4-df4009c76828.png)
+![Dischord db schema](https://user-images.githubusercontent.com/97479364/172430081-d6b919c2-072e-44cb-93e8-dd233dcdb251.png)
 
