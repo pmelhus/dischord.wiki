@@ -5,6 +5,7 @@ Dischord, a messaging app, is a website for musicians to network and connect wit
 * Users can use a demo login to explore the site.
 * Users can't use certain features without logging in (creating servers, channels, or direct messaging).
 * Logged in users are directed to their main page displaying their servers and inboxes
+* Logged in users can edit their personal information and display profile picture.
 
 # 2. Hosting on Heroku
 
