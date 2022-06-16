@@ -29,20 +29,8 @@ Logged in users can...
 * Delete their messages.
 * View all of the messages in a channel.
 
-# 6. Inboxes
-Logged in users can...
-* Create inboxes between themself and other users.
-* Delete inboxes between themself and other users.
-* View their own inboxes.
 
-# 7. Direct Messages
-Logged in users can...
-* Create messages inside of inboxes.
-* Edit their messages inside of inboxes.
-* View their messages inside of inboxes.
-* Delete their messages inside of inboxes.
-
-# 7. Production README
+# 6. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -52,7 +40,7 @@ Logged in users can...
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-# 8. Bonus Features
+# 7. Bonus Features
 * All messaging implemented with web sockets for instant messaging.
 * Voice chat in servers for musicians to play music together.
 * Songs page for users to upload their music to showcase.
