@@ -28,10 +28,4 @@ As a registered user...
 * I would like to edit the messages that I post inside of a channel.
 * I would like to delete the messages that I posted inside of a channel.
 
-# Direct Messages/Inbox
-As a registered user...
-* I would like to create/send a message to another user's inbox.
-* I would like to view my created/received direct messages in an inbox.
-* I would like to edit the message content of my messages in my inbox.
-* I would like to delete the messages that I have sent to another a user
 
